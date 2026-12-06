@@ -1,1 +1,20 @@
-/*  your css code here. If applicable */
+/* Main container */
+section {
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+/* Individual testimonial boxes */
+.testimonial {
+  padding: 15px;
+  border: 1px solid #ccc;
+  background-color: white;
+  margin-bottom: 15px;
+}
+
+/* Author alignment */
+.author {
+  /* display: block; */
+  text-align: right;
+  font-style: italic;
+}
